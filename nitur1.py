@@ -3,6 +3,7 @@ import win32file
 import win32con
 import logging
 
+
 log_name = "log.log"
 #StreamHandler - print msg on screen
 logging.basicConfig(level = logging.INFO, format="%(asctime)s - %(levelname)s - %(message)s",
