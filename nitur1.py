@@ -1,8 +1,10 @@
+#https://github.com/AmitNutman/NiturFiles
+#עמית נוטמן ואורי קליין
+
 import os
 import win32file
 import win32con
 import logging
-import urllib.parse
 import webbrowser
 import threading
 import shutil
