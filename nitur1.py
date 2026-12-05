@@ -14,6 +14,10 @@ from pathlib import Path
 pic_endings = ["png", "jpeg", "bmp", "jpg"]
 
 def enter_pic():
+    """
+    asks the user for a picture name and open that tab
+    :return: None
+    """
     while True:
         pic_name = input("enter your picture name: ")
         url = f"https://www.google.com/search?q={pic_name}&tbm=isch"
